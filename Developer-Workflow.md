@@ -10,7 +10,7 @@ Artemis tracks upcoming work through [github issues](https://github.com/DiamondL
     * A description for the reviewer on how to test the change
 
    The developer should then move the issue to the `Review` column on the project board
-1. The developer should then pick another issue from the review column to review
+1. The developer should then pick another issue from the review column to review (You can find issues that need review by using `is:pr is:open review:required -assignee:XXXX` in the PR search box where XXXX is your GH username 
 1. When reviewing you should ensure the code meets the [coding standards](https://github.com/DiamondLightSource/python-artemis/wiki/Coding-Standards). If you have comments for the reviewer you could add them with the following prefixes to be helpful:
     * Nit - This is arguably just taste, you don't mind if the developer doesn't follow this
     * Should - This will improve code quality but unlikely to affect functionality. If the developer doesn't want to do this they should write an explanation.
