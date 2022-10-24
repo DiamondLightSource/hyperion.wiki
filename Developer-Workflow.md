@@ -16,6 +16,8 @@ Artemis tracks upcoming work through [github issues](https://github.com/DiamondL
     * Should - This will improve code quality but unlikely to affect functionality. If the developer doesn't want to do this they should write an explanation.
     * Must - This will negatively affect functionality if not implemented. 
 1. If the review passes then the reviewer should approve the change and merge it
-1. If the review fails the reviewer should request any changes and move the issue back to `In Progress` on the project board
+1. If the review fails the reviewer should request any changes and move the issue back to `In Progress` on the project board (this issue is said to require rework)
+1. A developer should ideally pick up any rework PRs before starting new work
+1. When a developer is happy that a rework is complete they should press the `re-request review` button and move the issue back to review
 
 Much of the movement of issues on the project board can be automated, to be done in https://github.com/DiamondLightSource/python-artemis/issues/87
