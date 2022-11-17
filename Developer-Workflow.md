@@ -3,7 +3,7 @@ Artemis tracks upcoming work through [github issues](https://github.com/DiamondL
 1. An issue is written describing a piece of work. This should be as clear as possible, ideally with measurable Acceptance Criteria. **Development work should not be done without an issue describing it**.
 1. At the sprint meetings issues are prioritised and it is collaboratively decided what to work on for the following sprint, these will be put in the `To Do` column of the project board. If an issue is urgent it can be pulled into the sprint with the agreement of one other developer. Outside collaborators (e.g. those not in the MX DAQ team) are free to work on issues of their own choosing without them being prioritised this way.
 1. A developer can pick any of the issues out of the `To Do` column to work on, when they do this they should assign the issue to themselves and move it into the `In Progress` column of the project board.
-1. Developers should then branch of `main` to do the work, the branch name should be along the lines `XX_description` where `XX` is the issue number and `description` is a brief snake case ticket description. Each commit on the branch should reference the issue using the #XX notation.
+1. Developers should then branch off `main` to do the work, the branch name should be along the lines `XX_description` where `XX` is the issue number and `description` is a brief snake case ticket description. Each commit on the branch should reference the issue using the #XX notation.
 1. When the developer is happy with the work they should make a PR merging the branch. The PR should have the following:
     * The issue number in the title
     * `Fixes #XX` in the description, where XX is the issue number
