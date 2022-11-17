@@ -5,7 +5,7 @@ Artemis tracks upcoming work through [github issues](https://github.com/DiamondL
 1. A developer can pick any of the issues out of the `To Do` column to work on, when they do this they should assign the issue to themselves and move it into the `In Progress` column of the project board.
 1. Developers should then branch off `main` to do the work, the branch name should be along the lines `XX_description` where `XX` is the issue number and `description` is a brief snake case ticket description. You can create a branch with `git checkout -b XX_description`.
 1. Developers then add code to solve the issue. Every now again you should commit new work to git, this is like doing a save. You can do this by doing `git commit -m "#XX Description of the commit"` (where XX is the issue number). 
-1. Push your changes to Github by running `git push --set-upstream origin XX_description` (where `XX_description` is the branch name, note that the console will autocomplete the branch name for you)
+1. Push your changes to Github by running `git push --set-upstream origin XX_description` (where `XX_description` is the branch name, note that the console will tab-complete the branch name for you)
 1. When the developer is happy with the work they should make a PR merging the branch. The PR should have the following:
     * The issue number in the title
     * `Fixes #XX` in the description, where XX is the issue number
