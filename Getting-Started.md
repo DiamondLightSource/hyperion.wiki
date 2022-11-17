@@ -3,7 +3,7 @@ These notes are aimed at anyone who wants to get more involved in Artemis develo
 ## Development Environment
 To get started with developing Artemis, do the following:
 * Clone this repo `git clone git@github.com:DiamondLightSource/python-artemis.git`
-* Use the instructions in the README to get a dev environment set up
+* Use the instructions in the [README](https://github.com/DiamondLightSource/python-artemis#readme) to get a dev environment set up
 * You can now use your chosen IDE to develop with, however vscode is the recommended IDE. This can be used at DLS by running:
 ```bash
 cd /where/this/project/is
