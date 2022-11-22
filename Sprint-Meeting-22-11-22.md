@@ -1,10 +1,10 @@
 The sprint meeting mostly consisted of discussing tickets
 
 ### Ticket discussion
-* Double logging blocked issue
+* [Double logging blocked issue](https://github.com/DiamondLightSource/python-artemis/issues/273)
     * Should reproduce the problem.
     * Should message Murray in scicomp about this issue.
-* We agreed that the Point2D and Point3D should be swapped to numpy arrays.
+* [We agreed that the Point2D and Point3D should be swapped to numpy arrays](https://github.com/DiamondLightSource/python-artemis/issues/348)
 * We agreed that making an ophyd device for the backlight keyence controller, it is better to make a PV to control backlight brightness than do work on something which will be deprecated soon.
 * We explored the idea of publishing metrics.
     * For now David has been working on a prototype for this which stores a log locally, but we could think about using open telemetry to publish.
