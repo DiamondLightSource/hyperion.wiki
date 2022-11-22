@@ -5,9 +5,9 @@ The sprint meeting mostly consisted of discussing tickets
     * Should reproduce the problem.
     * Should message Murray in scicomp about this issue.
 * [We agreed that the Point2D and Point3D should be swapped to numpy arrays](https://github.com/DiamondLightSource/python-artemis/issues/348)
-* We agreed that making an ophyd device for the backlight keyence controller, it is better to make a PV to control backlight brightness than do work on something which will be deprecated soon.
+* [We agreed that making an ophyd device for the backlight keyence controller, it is better to make a PV to control backlight brightness than do work on something which will be deprecated soon.](https://github.com/DiamondLightSource/python-artemis/issues/317)
 * We explored the idea of publishing metrics.
-    * For now David has been working on a prototype for this which stores a log locally, but we could think about using open telemetry to publish.
+    * [For now David has been working on a prototype for this which stores a log locally, but we could think about using open telemetry to publish](https://github.com/DiamondLightSource/python-artemis/issues/129).
     * We should think about doing this with open telemetry maybe. Dan Fernandes is currently working on something similar.
 * #372 "define what is valid for a rotation scan" is in need of review.
     * We should make sure to take into account the max velocity.
