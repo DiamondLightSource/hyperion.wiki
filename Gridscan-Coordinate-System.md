@@ -11,4 +11,4 @@ The diagram below shows the x,y,z directions of the smargon motor coordinate sys
 * y is +ve towards the ceiling.
 * z is +ve towards the detector parallel to the beam.
 
-![Untitled Diagram drawio(1)](https://user-images.githubusercontent.com/21142790/206439524-0025aecc-80cc-4e0e-8346-88f0e81e8cfe.png)
+![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/21142790/206442541-15de870b-d7cd-4916-9147-f7937fdfa3c9.png)
