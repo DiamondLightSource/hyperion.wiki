@@ -8,4 +8,5 @@ The diagram below shows the x,y,z directions of the smaargon motor coordinate sy
 * x is +ve towards the car park.
 * y is +ve towards the ceiling.
 * z is +ve towards the detector parallel to the beam.
+
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/21142790/206422798-d85466d9-bbee-4ba4-97b9-17bbed491a68.png)
