@@ -19,8 +19,9 @@ In the OAV image, the below coordinate system is used. Edge waveforms are flippe
 $$y \to (y_{max} - y) \qquad x \to x$$
 
 
-![image_coords drawio](https://user-images.githubusercontent.com/21142790/206673373-bd1bc56d-289a-4862-84d6-00b3c36d362f.png)
 
+
+![image_coords drawio(1)](https://user-images.githubusercontent.com/21142790/206676034-a2fce5b4-1fab-42b9-9efc-11074fad4809.png)
 
 
 
