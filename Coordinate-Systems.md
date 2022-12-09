@@ -10,5 +10,15 @@ The diagram below shows the x,y,z directions of the smargon motor coordinate sys
 * x is +ve towards the car park.
 * y is +ve towards the ceiling.
 * z is +ve towards the detector parallel to the beam.
+* The x and y coordinates of the image are also shown, the image feed has x from right to left, y from top to bottom, with the pin to the right of the image
 
-![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/21142790/206442541-15de870b-d7cd-4916-9147-f7937fdfa3c9.png)
+![Untitled Diagram(1) drawio](https://user-images.githubusercontent.com/21142790/206672553-97feb1ff-ef36-402c-a100-b5126e7c3e37.png)
+
+# Note On TipX, TipY
+In the OAV image, the below coordinate system is used. Edge waveforms are flipped upside down $y \to (y_{max} - y,\qquad) x \to x$. This means a change of coordinates needs to be done when calculating the distances between the pin centre and the beam centre.
+
+![image_coords drawio](https://user-images.githubusercontent.com/21142790/206673373-bd1bc56d-289a-4862-84d6-00b3c36d362f.png)
+
+
+
+
