@@ -14,7 +14,7 @@ The diagram below shows the x,y,z directions of the smargon motor coordinate sys
 
 ![Untitled Diagram(1) drawio](https://user-images.githubusercontent.com/21142790/206672553-97feb1ff-ef36-402c-a100-b5126e7c3e37.png)
 
-# Note On TipX, TipY
+# OAV Image Coordinate System
 In the OAV image, the below coordinate system is used. Edge waveforms are flipped upside down relative to the standard x,y of the image. This means we change from the waveform coordinate system to the standard x,y when calculating the distances between the pin centre and the beam centre.
 $$y \to (y_{max} - y) \qquad x \to x$$
 
