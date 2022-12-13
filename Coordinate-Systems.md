@@ -28,9 +28,11 @@ The diagram below shows the x,y,z directions of the smargon motor coordinate sys
 # OAV Image Coordinate System
 In the OAV image the below coordinate system is used (with units in pixels). 
 
-
-
-
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/21142790/207297611-f67dfc25-a3a5-4ade-a1e7-28b54a136fa6.png)
+
+## Conversion Between OAV Image and Smargon
+At $\omega = 0$, $x$ and $y$ in the camera are antiparallel to $x$ and $y$ in the smargon. $y$ in the camera are is parallel to $z$ of the smargon at $x$ = $\frac{\pi}{2}$. Then to convert from the camera to smargon coordinate systems we map
+
+$$x = -x, \quad y = -y\cos(\omega),\quad z = y sin(\omega).$$
 
 
