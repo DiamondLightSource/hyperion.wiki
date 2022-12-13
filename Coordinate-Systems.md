@@ -33,6 +33,6 @@ In the OAV image the below coordinate system is used (with units in pixels).
 ## Conversion Between OAV Image and Smargon
 At $\omega = 0$, $x$ and $y$ in the camera are antiparallel to $x$ and $y$ in the smargon. $y$ in the camera are is parallel to $z$ of the smargon at $x$ = $\frac{\pi}{2}$. Then to convert from the camera to smargon coordinate systems we map
 
-$$x = -x, \quad y = -y\cos(\omega),\quad z = y sin(\omega).$$
+$$x_\text{smargon} = -x, \quad y_\text{smargon} = -y\cos(\omega),\quad z_\text{smargon} = y sin(\omega).$$
 
 
