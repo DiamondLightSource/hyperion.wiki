@@ -11,7 +11,7 @@ The diagram below shows the x,y,z directions of the smargon motor coordinate sys
 * y is +ve towards the ceiling when $\omega = 0$.
 * z is +ve towards the detector/oav and parallel to the beam when $\omega = 0$.
 * The x and y coordinates of the image are also shown, the image feed has x from left to right, y from top to bottom, with the pin to the right of the image.
-* $\omega$ is anticlockwise.
+* $\omega$ rotates from the y axis at $omega = 0$ (the floor to ceiling).
 
 ### $\omega = 0$
 
