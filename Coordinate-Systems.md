@@ -15,11 +15,14 @@ The diagram below shows the x,y,z directions of the smargon motor coordinate sys
 
 ### $\omega = 0$
 
-![omega=0](https://user-images.githubusercontent.com/21142790/207297383-6dbfef15-1ffb-4afc-be6e-1581f523ac3c.png)
+![Untitled Diagram(1) drawio(1)](https://user-images.githubusercontent.com/21142790/207301740-b8d62a18-bf9d-4da8-a151-a53c8ac52b8d.png)
+
 
 ### $\omega = \alpha$
 
-![omega=alpha](https://user-images.githubusercontent.com/21142790/207297500-c84ae779-9343-4dbd-b64a-ea24f2d39df5.png)
+![Untitled Diagram(1) drawio(3)](https://user-images.githubusercontent.com/21142790/207302310-2657d82a-dcaf-4495-b4ce-c713f06a5759.png)
+
+
 
 
 # OAV Image Coordinate System
