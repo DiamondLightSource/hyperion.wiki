@@ -1,3 +1,6 @@
+# Pre-release
+Before a release you should run all the system tests on your local machine.
+
 # Creating a release
 
 Releases are created through the Github release interface. To make one go [here](https://github.com/DiamondLightSource/python-artemis/releases/new). Select `Choose a new tag` and type the version of the release. The release version should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be.
