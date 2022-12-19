@@ -17,11 +17,11 @@ Releases should obviously be versioned higher than the previous latest release. 
 **Remember to discuss any new deployments with the appropriate beamline scientist.** The `deploy_artemis.py` script will deploy the latest Artemis version to a specified beamline you can run it from your Artemis dev environment with e.g.
 ```bash
 source .venv/bin/activate
-python deploy_artemis i03
+python deploy_artemis --beamline i03
 ```
 If you want to test the script you can run:
 ```bash
 source .venv/bin/activate
-python deploy_artemis dev
+python deploy_artemis --beamline dev
 ```
 and a released version will be put in `/tmp/artemis_release_test`
