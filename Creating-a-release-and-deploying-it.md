@@ -5,7 +5,7 @@ Before a release you should run all the system tests on your local machine.
 
 Releases are created through the Github release interface. To make one go [here](https://github.com/DiamondLightSource/python-artemis/releases/new). Select `Choose a new tag` and type the version of the release. The release version should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be.
 
-Click on `Generate release notes`. This will create a _starting_ set of release notes based on PR titles since the last release. You should now manually go through each line on the release notes and read it from the perspective of a beamline scientist. It should be clear from each what the change means to the beamline and should have links to easily find further info.
+Change the "previous release" setting to the previous release (`auto` doesn't seem to work very well), and click on `Generate release notes`. This will create a _starting_ set of release notes based on PR titles since the last release. You should now manually go through each line on the release notes and read it from the perspective of a beamline scientist. It should be clear from each what the change means to the beamline and should have links to easily find further info.
 
 ### Deciding release numbers
 Releases should obviously be versioned higher than the previous latest release. Otherwise you should follow this guide:
