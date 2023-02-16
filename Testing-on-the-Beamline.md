@@ -10,7 +10,7 @@ By keeping to this schedule as much as possible we avoid the GDA issue of having
 There may be some cases where you're not confident that the code you're working on is correct and you would like to test it on the beamline. This should not be a regular occurrence but in this case you should:
 1. Switch the production deployment to your code
 2. Do the testing, making sure you not all the issues sufficiently so you can test them offline
-3. Switch production back to the release tag
+3. **Switch production back to the release tag**
 4. Get your code merged as soon as possible, ideally within the week
 
 ### Gotchas
