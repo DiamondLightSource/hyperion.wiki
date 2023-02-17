@@ -14,4 +14,4 @@ There may be some cases where you're not confident that the code you're working 
 4. Get your code merged as soon as possible, ideally within the week
 
 ### Gotchas
-It can sometimes be hard to test on beam off days as GDA has code ensuring there is beam before running Artemis. You can fool GDA into thinking there is beam by running `beam_off_trickery.sh`. Whilst this script is running GDA will run w/o beam, on killing the script it will revert to checking for beam. Logging out of the machine running it will kill the script so you should run it on a beamline workstation, **not on the control machine**.
+It can sometimes be hard to test on beam off days as GDA has code ensuring there is beam before running Artemis. You can fool GDA into thinking there is beam by running `beam_off_trickery.sh`. This script will run continually (i.e. look like it's hung) but whilst it's running GDA will run w/o beam. On killing the script GDA will revert to checking for beam. Logging out of the machine running it will kill the script. You should run it on a beamline workstation, **not on the control machine**.
