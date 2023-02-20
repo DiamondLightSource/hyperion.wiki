@@ -2,4 +2,4 @@ Artemis employs a parameter model which is separated into external and internal 
 
 Externally supplied parameters are validated against a strict JSON schema, with a version tag, in order to reduce the chance of executing the wrong instructions.
 
-![Artemis parameter model drawio](https://user-images.githubusercontent.com/115003895/220111369-d3606af5-0e1b-4465-9c3f-a812b7897973.png)
+![Artemis parameter model](https://user-images.githubusercontent.com/115003895/220111553-5995307c-737f-41d4-af7e-deb2a7795ec8.png)
