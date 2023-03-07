@@ -10,10 +10,11 @@ To get started with developing Artemis, do the following:
 ```bash
 cd /where/this/project/is
 module load vscode
-code .
+code ./.vscode/python-artemis.code-workspace
 ```
 * You should then be able to run the unit tests in vscode by going to the testing panel and pressing the run all button in the top right (note the system tests will not necessarily pass at this point but all unit tests should):
 ![image](https://user-images.githubusercontent.com/10086797/198995115-6e548105-7d54-485d-aab8-ed8856b719d6.png)
+* Note that because Artemis makes heavy use of [Dodal](https://github.com/DiamondLightSource/dodal) the workspace specified above contains both repos. On first running vscode you may need to change the interpretter that `dodal` is using to be the same as the Artemis one (`.venv/bin/python`), see [here](https://code.visualstudio.com/docs/python/environments#_select-and-activate-an-environment) on how to do this.
 
 There are then two ways of making edits to the code:
 * For people making the occasional edits you can make a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks) and submit a PR through that
