@@ -11,7 +11,7 @@ Artemis tracks upcoming work through [github issues](https://github.com/DiamondL
     * The issue number in the title
     * `Fixes #XX` in the description, where XX is the issue number. For the dodal PR, this should link to the artemis issue.
     * A description for the reviewer on how to test the change
-    * If changes in dodal have been made, the artemis PR should link to the dodal PR.
+    * If changes in dodal have been made, the artemis PR should link to the dodal PR. Additionally, setup.cfg in the artemis root folder should be changed: in the line `dodal @ git+https://github.com/DiamondLightSource/python-dodal.git@hash`, change the hash to that of the relevant dodal commit.
 1. The developer should then pick another issue from the review column to review (You can find issues that need review by using `is:pr is:open review:required -author:XXXX` in the PR search box where XXXX is your GH username 
 1. When reviewing you should ensure the code meets the [coding standards](https://github.com/DiamondLightSource/python-artemis/wiki/Coding-Standards). If you have comments for the reviewer you could add them with the following prefixes to be helpful:
     * Nit - This is arguably just taste, you don't mind if the developer doesn't follow this
