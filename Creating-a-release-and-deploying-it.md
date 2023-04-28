@@ -21,10 +21,10 @@ Releases should obviously be versioned higher than the previous latest release. 
 # Deploying a release
 **Remember to discuss any new deployments with the appropriate beamline scientist.** The `/deploy/deploy_artemis.sh` script will deploy the latest Artemis version to a specified beamline. To do a new deployment you should run the deploy script from your Artemis dev environment with e.g.
 ```bash
-./deploy/deploy_artemis.py i03
+python ./deploy/deploy_artemis.py i03
 ```
 If you want to test the script you can run:
 ```bash
-./deploy/deploy_artemis.py dev
+python ./deploy/deploy_artemis.py dev
 ```
 and a released version will be put in `/tmp/artemis_release_test`
