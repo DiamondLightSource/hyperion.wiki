@@ -21,3 +21,6 @@ Artemis tracks upcoming work through [github issues](https://github.com/DiamondL
 1. If the review fails the reviewer should request any changes (this issue is said to require rework)
 1. A developer should ideally pick up any rework PRs before starting new work
 1. When a developer is happy that a rework is complete they should press the `re-request review` button on the PR
+
+## Modifying Code as Part of a Review
+Reviewers should feel free to make _small_ changes to a PR as part of a review e.g. typos, poorly named variables, fixing a test. However, if code has been changed in this way they need then need to run it past another developer (ideally the original developer). This means that no code is merged into main without being looked at by at least 2 people, ensuring collective responsibility for the codebase.
