@@ -3,7 +3,7 @@ Before a release you should run all the system tests on your local machine.
 
 # Creating a release
 1. Make sure dodal has an up-to-date release by following the processes [here](https://github.com/DiamondLightSource/dodal/wiki/Creating-a-Release).
-2. Create a new branch from `main` named after the release version. The release versions should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be.
+2. Create a new branch from `main` named `pre` followed by the release version e.g. `pre_v4.2.0`. The release versions should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be.
 3. On this branch pin the version of dodal to that made in step 1 and the latest release of nexgen
 4. Go [here](https://github.com/DiamondLightSource/python-artemis/releases/new). 
 5. Select `Choose a new tag` and type the version of the release.
