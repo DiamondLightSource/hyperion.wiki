@@ -19,7 +19,7 @@ Releases should obviously be versioned higher than the previous latest release. 
 * **Patch** - Bug fixes
 
 # Deploying a release
-**Remember to discuss any new deployments with the appropriate beamline scientist.** The `/deploy/deploy_artemis.sh` script will deploy the latest Artemis version to a specified beamline. To do a new deployment you should run the deploy script from your Artemis dev environment with e.g.
+**Remember to discuss any new deployments with the appropriate beamline scientist.** The `/deploy/deploy_artemis.sh` script will deploy the latest Artemis version to a specified beamline. Deployments live in `/dls_sw/ixx/software/bluesky/artemis_vXXX`. To do a new deployment you should run the deploy script from your Artemis dev environment with e.g.
 ```bash
 python ./deploy/deploy_artemis.py i03
 ```
