@@ -61,4 +61,4 @@ def test():
     func_under_test()
 ```
 
-There are some reasons to not always do this, particularly if you're patching objects but in general you should do this as much as possible.
+There are some reasons to not always do this, particularly if you're patching objects but in general you should do this as much as possible. For more info, see https://docs.python.org/3.3/library/unittest.mock.html#autospeccing
