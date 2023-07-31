@@ -1,0 +1,7 @@
+You can test that GDA is communicating correctly with Artemis by running a dummy mode version against it. To do this:
+
+1. Make sure you have `gda.mx.callArtemisInDummyMode=true` in your GDA properties
+2. Make sure you have any other Artemis properties so that it will call the correct code
+3. Start the `run_artemis.sh` script
+4. Start a dummy GDA client/server (probably an i03 version)
+5. For testing the Xray centre go to Data Collection then press the Xray Centring button
