@@ -24,11 +24,11 @@ This is the location of most of the Hyperion code. Throughout the codebase you w
 
 There are then a number of plans for centring the sample:
 
-* [`flyscan_xray_centre_plan`](#flyscan_xray_centre) - triggers a hardware-based grid scan and moves to the xray centre as returned from `zocalo`
-* [`oav_grid_detection_plan`](#oav_grid_detection) - optically calculates a grid for a scan that would cover the whole sample
-* `grid_detect_then_xray_centre_plan` - performs an [OAV grid detection](#oav_grid_detection) then a [flyscan xray centre](#flyscan_xray_centre_plan)
-* [`pin_tip_centring_plan`](#pin_tip_centre) - optically finds the tip of the pin and moves to it
-* [`pin_centre_then_xray_centre_plan`](#pin_tip_centre_then_xray_centre) - [optically centres the pin](#pin_tip_centre), then centres using a grid detect and xray centre. Currently this is the main entry point for Hyperion from GDA.
+* [`flyscan_xray_centre_plan`](#flyscan-xray-centre) - triggers a hardware-based grid scan and moves to the xray centre as returned from `zocalo`
+* [`oav_grid_detection_plan`](#oav-grid-detection) - optically calculates a grid for a scan that would cover the whole sample
+* [`grid_detect_then_xray_centre_plan`](#grid-detect-then-xray-centre) - performs an [OAV grid detection](#oav-grid-detection) then a [flyscan xray centre](#flyscan_xray_centre_plan)
+* [`pin_tip_centring_plan`](#pin-tip-centre) - optically finds the tip of the pin and moves to it
+* [`pin_centre_then_xray_centre_plan`](#pin-tip-centre-then-xray-centre) - [optically centres the pin](#pin_tip_centre), then centres using a grid detect and xray centre. Currently this is the main entry point for Hyperion from GDA.
 
 These call each other in the following way:
 
@@ -42,11 +42,50 @@ Finally, there are some standalone plans:
 * `optimise_attenuation_plan` - optimises the attenuator based on the fluorescence detector
 * `rotation_scan_plan` - performs a rotation scan
 
-## Pin tip Centre then Xray Centre
-
 ### Flyscan Xray Centre
+This plan does the following, in roughly this order:
+1. Move to omega 0
+2. Read hardware values for ispyb (a grid scan entry will be added in the background, see [here](#external-interactions))
+3. Setup zebra and motion devices for a grid scan to be done in the motion controller
+4. Wait for the Eiger to finish arming or arm the Eiger if it hasn't already been done
+5. Run the motion control gridscan
+6. Wait for grid scan to end
+7. Retrieve the xray centring results from `Zocalo` (which will be gathered in the background see [here](#external-interactions))
+8. Move to the centre from these results and move the aperture based on the bounding box of the results
 
+### OAV Grid Detection
+This plan does the following, in roughly this order:
+1. Move to omega 0
+2. Calculate the 2D grid size using the edge arrays from the OAV
+3. Trigger the OAV device to take snapshots, both with and without the grid
+4. Read the snapshot paths (which will be gathered for ispyb in the background, see [here](#external-interactions))
+5. Repeat 2-4 for omega 90
+6. Return the grid positions
+
+### Grid Detect Then Xray Centre
+This plan does the following, in roughly this order:
+1. If called standalone - start preparing for data collection
+2. Do an [OAV grid detection](#oav-grid-detection)
+3. Convert the parameters calculated in 2 into something we can send to flyscan xray centre
+5. Move the backlight out, set the aperture to small and wait for the detector to finish moving
+6. Do a [flyscan xray centre](#flyscan-xray-centre)
+
+### Pin Tip Centre
+This plan does the following, in roughly this order:
+1. Configure the oav for image edge detection
+2. If we can't find the tip attempt to move it into view by scanning a few large moves in x
+3. Move to the tip
+4. Rotate omega by 90
+6. Move to the tip again
+
+### Pin Tip Centre then Xray Centre
+This plan does the following, in roughly this order:
+1. Start preparing for data collection (e.g. arm the detector)
+2. Do a [pin tip centre](#pin-tip-centre)
+3. Do a [grid detection then xray centre](#grid-detect-then-xray-centre)
 
 ## Parameters
+TBD
 
 ## External Interactions
+TBD
