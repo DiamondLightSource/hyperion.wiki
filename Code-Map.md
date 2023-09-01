@@ -43,7 +43,7 @@ Finally, there are some standalone plans:
 * `rotation_scan_plan` - performs a rotation scan
 
 ### Flyscan Xray Centre
-This plan does the following, in roughly this order:
+[This plan](https://github.com/DiamondLightSource/hyperion/blob/main/src/hyperion/experiment_plans/flyscan_xray_centre_plan.py) does the following, in roughly this order:
 1. Move to omega 0
 2. Read hardware values for ispyb (a grid scan entry will be added in the background, see [here](#external-interactions))
 3. Setup zebra and motion devices for a grid scan to be done in the motion controller
@@ -54,7 +54,7 @@ This plan does the following, in roughly this order:
 8. Move to the centre from these results and move the aperture based on the bounding box of the results
 
 ### OAV Grid Detection
-This plan does the following, in roughly this order:
+[This plan](https://github.com/DiamondLightSource/hyperion/blob/main/src/hyperion/experiment_plans/oav_grid_detection_plan.py) does the following, in roughly this order:
 1. Move to omega 0
 2. Calculate the 2D grid size using the edge arrays from the OAV
 3. Trigger the OAV device to take snapshots, both with and without the grid
@@ -63,7 +63,7 @@ This plan does the following, in roughly this order:
 6. Return the grid positions
 
 ### Grid Detect Then Xray Centre
-This plan does the following, in roughly this order:
+[This plan](https://github.com/DiamondLightSource/hyperion/blob/main/src/hyperion/experiment_plans/grid_detect_then_xray_centre_plan.py) does the following, in roughly this order:
 1. If called standalone - start preparing for data collection
 2. Do an [OAV grid detection](#oav-grid-detection)
 3. Convert the parameters calculated in 2 into something we can send to flyscan xray centre
@@ -71,7 +71,7 @@ This plan does the following, in roughly this order:
 6. Do a [flyscan xray centre](#flyscan-xray-centre)
 
 ### Pin Tip Centre
-This plan does the following, in roughly this order:
+[This plan](https://github.com/DiamondLightSource/hyperion/blob/main/src/hyperion/experiment_plans/pin_tip_centring_plan.py) does the following, in roughly this order:
 1. Configure the oav for image edge detection
 2. If we can't find the tip attempt to move it into view by scanning a few large moves in x
 3. Move to the tip
@@ -79,7 +79,7 @@ This plan does the following, in roughly this order:
 6. Move to the tip again
 
 ### Pin Tip Centre then Xray Centre
-This plan does the following, in roughly this order:
+[This plan](https://github.com/DiamondLightSource/hyperion/blob/main/src/hyperion/experiment_plans/pin_centre_then_xray_centre_plan.py) does the following, in roughly this order:
 1. Start preparing for data collection (e.g. arm the detector)
 2. Do a [pin tip centre](#pin-tip-centre)
 3. Do a [grid detection then xray centre](#grid-detect-then-xray-centre)
