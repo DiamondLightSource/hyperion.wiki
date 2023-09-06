@@ -10,7 +10,7 @@ To get started with developing Hyperion, do the following:
 ```bash
 cd /where/this/project/is
 module load vscode
-code ./.vscode/python-artemis.code-workspace
+code ./.vscode/hyperion.code-workspace
 ```
 * You should then be able to run the unit tests in vscode by going to the testing panel and pressing the run all button in the top right (note the system tests will not necessarily pass at this point but all unit tests should):
 ![image](https://user-images.githubusercontent.com/10086797/198995115-6e548105-7d54-485d-aab8-ed8856b719d6.png)
@@ -23,7 +23,7 @@ There are then two ways of making edits to the code:
 When writing code, particularly as a regular developer, you should follow the [documented workflow](Developer-Workflow). This workflow is mostly based of the [GH Workflow](https://docs.github.com/en/get-started/quickstart/github-flow) and is a little different from the gerrit flow.
 
 ## Beamline Deployment
-See [here](https://github.com/DiamondLightSource/hyperion/wiki/Creating-a-release-and-deploying-it#deploying-a-release) for instructions on deploying a new version of Hyperion. It can then be run by running the [run_artemis.sh](https://github.com/DiamondLightSource/hyperion/blob/main/run_artemis.sh) script from the beamline control machine as `gda2`. Alternatively, if the beamline is already running Artemis you can just call `hyperion_restart()` from the GDA Jython console. For GDA to talk to Hyperion it needs to be switched to [this change](https://gerrit.diamond.ac.uk/c/gda/gda-mx/+/36713) and a server restart. Subsequently any Xraycentring gridscans run by GDA will use Hyperion. Details on where the logs are and other info for debugging Hyperion as a reasonably well informed user can be found [here](https://confluence.diamond.ac.uk/display/MXGDA/User+Docs).
+See [here](https://github.com/DiamondLightSource/hyperion/wiki/Creating-a-release-and-deploying-it#deploying-a-release) for instructions on deploying a new version of Hyperion. It can then be run by running the [run_hyperion.sh](https://github.com/DiamondLightSource/hyperion/blob/main/run_hyperion.sh) script from the beamline control machine as `gda2`. Alternatively, if the beamline is already running Hyperion you can just call `hyperion_restart()` from the GDA Jython console. For GDA to talk to Hyperion it needs to be switched to [this change](https://gerrit.diamond.ac.uk/c/gda/gda-mx/+/36713) and a server restart. Subsequently any Xraycentring gridscans run by GDA will use Hyperion. Details on where the logs are and other info for debugging Hyperion as a reasonably well informed user can be found [here](https://confluence.diamond.ac.uk/display/MXGDA/User+Docs).
 
 ## Background on Bluesky
 The written [Bluesky tutorial](https://nsls-ii.github.io/bluesky/tutorial.html) or the [interactive one](https://mybinder.org/v2/gh/bluesky/tutorials/main) are good places to start on on how to use Bluesky, which Hyperion uses for the actual logic of how to do a scan. The other infrastructure that Hyperion uses is:
