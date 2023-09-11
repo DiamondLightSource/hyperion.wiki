@@ -44,14 +44,16 @@ Finally, there are some standalone plans:
 
 ### Flyscan Xray Centre
 [This plan](https://github.com/DiamondLightSource/hyperion/blob/main/src/hyperion/experiment_plans/flyscan_xray_centre_plan.py) does the following, in roughly this order:
-1. Move to omega 0
-2. Read hardware values for ispyb (a grid scan entry will be added in the background, see [here](#external-interactions))
-3. Setup zebra and motion devices for a grid scan to be done in the motion controller
-4. Wait for the Eiger to finish arming or arm the Eiger if it hasn't already been done
-5. Run the motion control gridscan
-6. Wait for grid scan to end
-7. Retrieve the xray centring results from `Zocalo` (which will be gathered in the background see [here](#external-interactions))
-8. Move to the centre from these results and move the aperture based on the bounding box of the results
+1. Move to desired transmission (and turn off xbpm feedback)
+2. Move to omega 0
+3. Read hardware values for ispyb (a grid scan entry will be added in the background, see [here](#external-interactions))
+4. Setup zebra and motion devices for a grid scan to be done in the motion controller
+5. Wait for the Eiger to finish arming or arm the Eiger if it hasn't already been done
+6. Run the motion control gridscan
+7. Wait for grid scan to end
+8. Retrieve the xray centring results from `Zocalo` (which will be gathered in the background see [here](#external-interactions))
+9. Move to the centre from these results and move the aperture based on the bounding box of the results
+10. Move to 100% transmission (and turn on xbpm feedback)
 
 ### OAV Grid Detection
 [This plan](https://github.com/DiamondLightSource/hyperion/blob/main/src/hyperion/experiment_plans/oav_grid_detection_plan.py) does the following, in roughly this order:
