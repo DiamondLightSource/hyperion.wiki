@@ -1,12 +1,22 @@
 These notes are aimed at anyone who wants to get more involved in Hyperion development, likely DLS staff. As such it is mostly aimed at people that are not necessarily familiar with GitHub workflows and Python 3 development.
 
 ## Development Environment
-This codebase is public so you are free to clone it without any privileges. However, if you wish to make edits you must first have a GitHub account, which you should set up with [ssh](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
+This codebase is public so you are free to clone it without any privileges. However, if you wish to make edits you must first have a GitHub account.
 
 To get started with developing Hyperion, do the following:
 * Clone this repo `git clone git@github.com:DiamondLightSource/hyperion.git`
 * Use the instructions in the [README](https://github.com/DiamondLightSource/hyperion#development-installation) to get a dev environment set up
-* You can now use your chosen IDE to develop with, however vscode is the recommended IDE. This can be used at DLS by running:
+
+
+**Nb.** If you have a new system or have not connected to github with ssh before, you may get the following error message:
+
+```
+git@github.com: Permission denied (publickey).
+```
+
+in which case you need to set up ssh access to github with instructions here: [ssh](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+
+You can now use your chosen IDE to develop with, however vscode is the recommended IDE. This can be used at DLS by running:
 ```bash
 cd /where/this/project/is
 module load vscode
