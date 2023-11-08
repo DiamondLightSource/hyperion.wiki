@@ -24,3 +24,8 @@ Hyperion tracks upcoming work through [github issues](https://github.com/Diamond
 
 ## Modifying Code as Part of a Review
 Reviewers should feel free to make _small_ changes to a PR as part of a review e.g. typos, poorly named variables, fixing a test. However, if code has been changed in this way they need then need to run it past another developer (ideally the original developer). This means that no code is merged into main without being looked at by at least 2 people, ensuring collective responsibility for the codebase.
+
+## Dismissing a previous reviewer
+There may be times where one person requests changes on a PR, these changes are addressed and another person then approves it. In this case the PR still cannot be merged until the original review is dismissed. We're happy for people to dismiss stale reviews with the understanding that:
+* The new reviewer should check that the `must` and `should` comments have been addressed
+* If it's a big change it may still be worth the original reviewer looking again, if so they should make this clear to the original reviewer and the person that wrote the code
