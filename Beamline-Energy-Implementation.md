@@ -19,7 +19,9 @@ in beamLineEnergy it basically does the equivalent of
 				self.align_beam_worker()
 ```
 
-The entry point for setting the energy is in `beamLineEnergy.asynchronousMoveTo` which overrides the `asynchronousMoveTo` in `Scannable`. `ScannableMotionBase` delegates `moveTo` to the async version
+The entry point for setting the energy is in `beamLineEnergy.asynchronousMoveTo` which overrides the `asynchronousMoveTo` in `Scannable`. `ScannableMotionBase` delegates `moveTo` to the async version.
+`asynchronousMoveTo` ultimately calls `asynchronousMoveTo_worker` in `beamLineSpecificEnergy`
+
 
 HandleCollectRequests
 * do_automated_align - appears to be unused
