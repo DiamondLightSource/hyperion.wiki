@@ -45,9 +45,12 @@ in beamLineEnergy it basically does the equivalent of
 * reset attenuation
 * reenable feedback loop
 
+`AutomatedAlign`
 
+* is referenced by `HandleCollectRequests` in `do_automated_align()` but the latter appears to be unused
 
-HandleCollectRequests
-* do_automated_align - appears to be unused
+`QuickAlign`
+
+* not referenced by anything but is probably a manual entry point
 
 
