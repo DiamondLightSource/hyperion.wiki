@@ -26,7 +26,25 @@ in beamLineEnergy it basically does the equivalent of
    * `asynchronouseMoveTo_worker`sets the focus mode *Not sure if we need to implement this*
    * `asynchronouseMoveTo_worker`sets detector energy *Don't think we need to do this*
    * `asynchronouseMoveTo_worker`sets energy in `ChangeEnergyThread`, this is where it sets `BeamLineEnergy_Bragg_eV` and then calls `energyController.moveTo()`
+   * `asynchronouseMoveTo_worker` calls `align_beam_worker()` in the superclass which delegates to `align_beam_specific_worker()`
    * `asynchronouseMoveTo_worker` keeps all its async threads tracked in `energy_threads` array and waits for them to complete at the end of the func
+
+### align_beam_specific_worker()
+
+* Open the experiment shutter
+* Read initial state (Think this is what `setParameters` does)
+* close camera shutter
+* set attenuator transmission
+* disable feedback loop
+* set roll converter to target value
+* If full XBPM feedback
+   * find peak gaussian strategy #1
+* else
+   * find peak gaussian strategy #2
+* set slit size
+* reset attenuation
+* reenable feedback loop
+
 
 
 HandleCollectRequests
