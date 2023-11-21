@@ -26,6 +26,7 @@ in beamLineEnergy it basically does the equivalent of
    * `asynchronouseMoveTo_worker`sets the focus mode *Not sure if we need to implement this*
    * `asynchronouseMoveTo_worker`sets detector energy *Don't think we need to do this*
    * `asynchronouseMoveTo_worker`sets energy in `ChangeEnergyThread`, this is where it sets `BeamLineEnergy_Bragg_eV` and then calls `energyController.moveTo()`
+   * `asynchronouseMoveTo_worker` calls `mirrorFocus.check_voltages()` (when and if depends on factors)
    * `asynchronouseMoveTo_worker` calls `align_beam_worker()` in the superclass which delegates to `align_beam_specific_worker()`
    * `asynchronouseMoveTo_worker` keeps all its async threads tracked in `energy_threads` array and waits for them to complete at the end of the func
 
