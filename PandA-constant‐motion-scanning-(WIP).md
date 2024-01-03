@@ -1,8 +1,6 @@
 ### Things left to do
-* Ensure the `time_between_x_steps` PV and the period on the panda's `clock1` block are always the same
 * Identify and use the smallest working deadtime
 * Consider how the run-up distance should change according to the correction distance (see diagram) We don't need to worry about this if the smargon can get up to speed over the exposure distance
-* In the Hyperion layer, check that the `exposure time` and `x step size` doesn't result in a speed being calculated which is over the smargon limit (~10 mm/s, according to https://www.smaract.com/en/smargon)
 
 ### Definitions
 * Fly scan: According to the [bluesky documentation](https://blueskyproject.io/bluesky/async.html), a fly scan is a scan which, upon beginning, lets the hardware take control and then waits for a completion message from the hardware. For example, when using Hyperion, the software tells the hardware to 'start grid scans' and then waits for a signal telling it when it has finished.
