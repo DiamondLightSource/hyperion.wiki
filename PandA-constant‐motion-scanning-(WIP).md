@@ -1,6 +1,6 @@
 ### Things left to do
 * Identify and use the smallest working deadtime
-* Consider how the run-up distance should change according to the correction distance (see diagram) We don't need to worry about this if the smargon can get up to speed over the exposure distance
+* Consider how the run-up distance should change according to the correction distance (see diagram) We don't need to worry about this if the smargon can get up to speed over the exposure distance and if the run-up distance is at least this long
 * Properly install the panda IOC onto a server
 
 ### Definitions
