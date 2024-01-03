@@ -1,6 +1,7 @@
 ### Things left to do
 * Identify and use the smallest working deadtime
 * Consider how the run-up distance should change according to the correction distance (see diagram) We don't need to worry about this if the smargon can get up to speed over the exposure distance
+* Properly install the panda IOC onto a server
 
 ### Definitions
 * Fly scan: According to the [bluesky documentation](https://blueskyproject.io/bluesky/async.html), a fly scan is a scan which, upon beginning, lets the hardware take control and then waits for a completion message from the hardware. For example, when using Hyperion, the software tells the hardware to 'start grid scans' and then waits for a signal telling it when it has finished.
