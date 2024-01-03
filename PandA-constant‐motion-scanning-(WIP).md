@@ -8,7 +8,7 @@
 * Slow grid scan: A grid scan handled primarily by the software. For example, if hyperion had to manually change all the PV's through the Ophyd layer, this would be a slow grid scan
 * Constant-motion scan: A grid scan where the goniometer moves at a constant velocity through all its rows, and doesn't stop moving upon triggering.
 * Exposure distance: The distance the goniometer moves in the X direction while the detector is being exposed to capture an image
-* Run-up distance: The distance in the X direction given to the goniometer to allow for it to get to its desired velocity. This ensures a constant velocity when going across rows within the grid.
+* Run-up distance: The distance in the X direction given to the goniometer to allow for it to get to its desired velocity. The goniometer travels through its run-up distance before and after the trigger points for that row are sent - this ensures a constant velocity when going across rows within the grid.
 * Correction distance: The difference in trigger positions between the movement in positive and in negative X. This is needed for the detector to always be exposed over the same spatial region. Numerically, it is the same as the exposure distance
 * Safe distance: A value we add onto / takeaway from the final trigger position in the positive / negative X movements. Since encoder counts have a small random fluctuation, this safety barrier ensures that the final trigger point is used _before_ the signal is given to stop sending trigger signals.
 
