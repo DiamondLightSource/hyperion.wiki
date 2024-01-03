@@ -4,7 +4,7 @@
 * Consider how the run-up distance should change according to the correction distance (see diagram). We don't need to worry about this if the run-up distance is high enough
 
 ### Definitions
-* Fly scan: [According to the bluesky documentation](https://blueskyproject.io/bluesky/async.html), a fly scan is a scan which, upon beginning, lets the hardware take control and then waits for a completion message from the hardware. For example, when using Hyperion, the software tells the hardware to 'start grid scans' and then waits for a signal telling it when it has finished.
+* Fly scan: According to the [bluesky documentation](https://blueskyproject.io/bluesky/async.html), a fly scan is a scan which, upon beginning, lets the hardware take control and then waits for a completion message from the hardware. For example, when using Hyperion, the software tells the hardware to 'start grid scans' and then waits for a signal telling it when it has finished.
 * Slow grid scan: A grid scan handled primarily by the software. For example, if hyperion had to manually change all the PV's through the Ophyd layer, this would be a slow grid scan
 * Constant-motion scan: A grid scan where the goniometer moves at a constant velocity through all its rows, and doesn't stop moving upon triggering.
 * Exposure distance: The distance the smargon moves in the X direction while the detector is being exposed to capture an image
