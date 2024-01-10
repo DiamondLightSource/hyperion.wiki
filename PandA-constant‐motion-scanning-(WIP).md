@@ -18,10 +18,17 @@ Note that the X axis on this diagram can be thought of either in terms of distan
 
 
 
-
-
-# Panda sequencer table explanation
+# PandA sequencer table explanation
+The sequencer table in the Panda contains the triggering logic. It is a repeating 6-stage process:
+1. Wait for a physical trigger to be sent from the PPMAC to the PandA - this marks the start of the scan
+2. Do a position compare to wait for the goniometer position to enter the grid region (position 2 on the upper half of the triggering diagram). Between steps 1 and 2, the goniometer travels between points 1 and 2 on the upper half of the triggering diagram. Once this point is reached, begin sending triggers at a constant time period, equal to `exposure time` + `deadtime`
+3. Do another position compare to wait for the goniometer position to get to the end of its grid (plus a `safe distance`). This point corresponds to position 3 on the upper half of the triggering diagram. Once we reach this point, stop sending periodic trigger signals.
+4. Wait for another physical trigger to be sent from the PPMAC to the PandA - this tells the PandA that the scan has now changed direction, so the PandA should start its next position compare.
+5. Do a position compare to wait for the goniometer position to go below the end of the grid and then start sending periodic triggers again. Now that the goniometer's position is moving in the opposite direction, this position compare value must include the `correction distance`. This corresponds to point 2 on the lower half of the triggering diagram
+6. Do a position compare to wait for the goniometer position to go below the start of the grid and then stop sending trigger signals. For this position, we need to include the `safe distance` and the `correction distance`. It corresponds to point 3 on the lower half of the triggering diagram.
+After this, the PandA's sequencer table goes back to step 1 and it will receive another physical trigger to move it on once the goniometer direction as change. This repeats indefinitely until the motion script is complete, and no more of these physical triggers will be sent.
 
 # Motion program summary
+See https://gitlab.diamond.ac.uk/controls/motion/bl03i/-/blob/master/Settings/BL03I-MO-PMAC-03/PLCs/12_panda_grid_scan.pmc?ref_type=heads
 
 # How Hyperion sets up the panda using ophyd-async save/load
