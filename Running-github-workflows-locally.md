@@ -47,7 +47,7 @@ gh extension install https://github.com/nektos/gh-act
 
 ## Using
 
-When running `act`, it will expect the current directory to be a checked-out repository, so it is best to run against a separate cloned repo so that any changes don't mess up your local development repo. After that:
+When running `act`, it will expect the current directory to be a checked-out repository, so it is best to run against a separate cloned repo so that your dev repo is the upstream. After that:
 
 ```
 gh auth login
@@ -60,5 +60,17 @@ gh help act
 
 For information on available workflow actions, consult github workflow documentation:
 https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows
+
+Changes are written to the overlay file system, to see the "live" working tree, you need to shell into the docker container:
+
+```
+docker container ls
+
+CONTAINER ID   IMAGE                            COMMAND               CREATED          STATUS          PORTS     NAMES
+80af536078e4   catthehacker/ubuntu:act-latest   "tail -f /dev/null"   21 minutes ago   Up 21 minutes             act-pre-release-workflow-pin-dependency-versions-c2252e748e6f7f7d9c295ad8eb1d5f2231befc8d042db1a7e4d623530c0f859b
+
+docker container exec -t -i 80af536078e4 /bin/bash
+
+```
 
 
