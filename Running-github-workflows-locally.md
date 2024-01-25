@@ -73,6 +73,12 @@ docker container exec -t -i 80af536078e4 /bin/bash
 
 ```
 
+github actions
+---
+
+To perform github actions in the workflow pass your github token to act via the -s option, this will also get rid of rate-limit warnings when downloading.
+
+
 Testing workflows that push commits
 ---
 
