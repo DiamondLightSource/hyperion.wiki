@@ -73,6 +73,8 @@ docker container exec -t -i 80af536078e4 /bin/bash
 
 ```
 
+If you want to test python workflow scripts inside of the container, the `actions/setup-python` action installs python in `/opt/hostedtoolcache/Python`
+
 github actions
 ---
 
