@@ -73,4 +73,26 @@ docker container exec -t -i 80af536078e4 /bin/bash
 
 ```
 
+Testing workflows that push commits
+---
+
+In order to push commits to a local repo instead of github, the `origin` reference of the repo in the docker container will need to be accessible.
+
+To do this, you can make ssh keys available to the docker container via a bind mount and set the identity used by the ssh command called by git:
+
+```
+gh act \
+        --container-options "-v /scratch/github-workflow-test/bind:/bind" \
+        --env-file ../secrets \
+        -s GITHUB_TOKEN=<my_github_token> \
+        <workflow_name> [inputs...]
+```
+
+`secrets` contains an environment file with
+
+```
+GIT_SSH_COMMAND=ssh -i /bind/id_ed25519 -o UserKnownHostsFile=/bind/known_hosts
+```
+
+in the `bind` directory put `ssh` configuration files: populate with a .ssh  private key `id_ed25519` and add the origin server to the `known_hosts`
 
