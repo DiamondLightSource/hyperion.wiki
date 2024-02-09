@@ -29,6 +29,6 @@ The sequencer table in the Panda contains the triggering logic. It is a repeatin
 After this, the PandA's sequencer table goes back to step 1 and it will receive another physical trigger to move it on once the goniometer direction as change. This repeats indefinitely until the motion script is complete, and no more of these physical triggers will be sent.
 
 # Motion program summary
-See https://gitlab.diamond.ac.uk/controls/motion/bl03i/-/blob/master/Settings/BL03I-MO-PMAC-03/PLCs/12_panda_grid_scan.pmc?ref_type=heads
+To avoid the sample moving in the opposite direction to what the Panda's position compare is configured to expect, we enforce that the Y steps during the first grid is an even number: For a 3D grid scan, the [motion program](https://gitlab.diamond.ac.uk/controls/motion/bl03i/-/blob/master/Settings/BL03I-MO-PMAC-03/PLCs/12_panda_grid_scan.pmc?ref_type=heads) sets the goniometer to `X_START` at the beginning of the first grid, and again for the beginning of the second grid, irrespective of whether the sample ends up at the start of end of the row after its first grid. However, the Panda's position compare isn't configured to distinguish between 2D and 3D grid scans, and assumes the sample always travels in a snake trajectory. 
 
 # How Hyperion sets up the panda using ophyd-async save/load
