@@ -3,9 +3,9 @@ Before a release you should run all the system tests on your local machine.
 
 # Creating a release
 1. Make sure dodal has an up-to-date release by following the processes [here](https://github.com/DiamondLightSource/dodal/wiki/Creating-a-Release).
-2. Create a new branch from `main` named `pre` followed by the release version e.g. `pre_v4.2.0`. The release versions should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be.
+2. The release versions should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be.
 3. Go [here](https://github.com/DiamondLightSource/hyperion/actions/workflows/pre_release_workflow.yml). 
-5. In the "Run workflow" dropdown, ensure "Use workflow from Branch: main" selected, and type the (non-pre) version of the release.
+5. In the "Run workflow" dropdown, ensure "Use workflow from Branch: main" selected, and type the version of the release.
 6. Run the workflow - this will pin dependency versions and create the full release tag
 7. Go [to the new release workflow](https://github.com/DiamondLightSource/hyperion/releases/new). 
 8. Select the previously created full release version
