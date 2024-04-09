@@ -93,6 +93,7 @@ gh act \
         --container-options "-v /scratch/github-workflow-test/bind:/bind" \
         --env-file ../secrets \
         -s GITHUB_TOKEN=<my_github_token> \
+        -P ubuntu-latest=catthehacker/ubuntu:full-latest \
         <workflow_name> [inputs...]
 ```
 
@@ -104,3 +105,11 @@ GIT_SSH_COMMAND=ssh -i /bind/id_ed25519 -o UserKnownHostsFile=/bind/known_hosts
 
 in the `bind` directory put `ssh` configuration files: populate with a .ssh  private key `id_ed25519` and add the origin server to the `known_hosts`
 
+Github CLI
+---
+
+The default docker images used by `act` are small and don't contain all features. In order to run github cli in workflows (and possibly other things) you may need to specify a different docker image (see https://nektosact.com/usage/runners.html) using the `-P` option:
+
+```
+-P ubuntu-latest=catthehacker/ubuntu:full-latest
+```
