@@ -3,14 +3,10 @@ Before a release you should run all the system tests on your local machine.
 
 # Creating a release
 1. Make sure dodal has an up-to-date release by following the processes [here](https://github.com/DiamondLightSource/dodal/wiki/Creating-a-Release).
-2. Create a new branch from `main` named `pre` followed by the release version e.g. `pre_v4.2.0`. The release versions should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be.
-3. On this branch pin the version of dodal to that made in step 1 and the latest release of nexgen
-4. Go [here](https://github.com/DiamondLightSource/hyperion/releases/new). 
-5. Select `Choose a new tag` and type the version of the release.
-6. Select the branch created in step 2 as the target
-7. Click on `Generate release notes`. This will create a _starting_ set of release notes based on PR titles since the last release. 
-8. You should now manually go through each line on the release notes and read it from the perspective of a beamline scientist. It should be clear from each what the change means to the beamline and should have links to easily find further info.
-9. Publish the release
+2. Run the pre-release workflow [here](https://github.com/DiamondLightSource/hyperion/actions/workflows/pre_release_workflow.yml). Click the "Run workflow" drop-down and enter the release version e.g. `v9.2.0`. The release versions should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be. Run the workflow.
+4. Go [here](https://github.com/DiamondLightSource/hyperion/releases) and select the newly created draft release. 
+5. You should now manually go through each line on the release notes and read it from the perspective of a beamline scientist. It should be clear from each what the change means to the beamline and should have links to easily find further info.
+6. Publish the release
 
 ### Deciding release numbers
 Releases should obviously be versioned higher than the previous latest release. Otherwise you should follow this guide:
