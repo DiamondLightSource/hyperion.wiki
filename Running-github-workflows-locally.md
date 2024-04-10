@@ -108,8 +108,20 @@ in the `bind` directory put `ssh` configuration files: populate with a .ssh  pri
 Github CLI
 ---
 
-The default docker images used by `act` are small and don't contain all features. In order to run github cli in workflows (and possibly other things) you may need to specify a different docker image (see https://nektosact.com/usage/runners.html) using the `-P` option:
+The default docker images used by `act` are small and don't contain all features. In order to run github cli in workflows (and possibly other things) you may need to specify a different docker image (see https://nektosact.com/usage/runners.html) using the `-P` option.
 
 ```
 -P ubuntu-latest=catthehacker/ubuntu:full-latest
 ```
+
+If running rootless docker, the full-latest images will run into permission issues accessing your SSH private key as above as unlike the default images the workflow runs as the `runner` user instead of `root`, to fix this you can create your own docker image with the key `chown`ed to the correct user with a Dockerfile similar to
+
+```
+FROM catthehacker/ubuntu:full-latest
+ADD --chown=runner:runner bind /bind 
+```
+
+then build it with `docker build .`
+
+you will also need to specify `--pull=false` to prevent `act` from trying to pull your image from dockerhub.
+
