@@ -10,13 +10,18 @@ Before a release you should run all the system tests on your local machine.
 6. Publish the release
 
 ### Deciding release numbers
+
 Releases should obviously be versioned higher than the previous latest release. Otherwise you should follow this guide:
 * **Major** - Changes that will break compatibility between GDA and Hyperion, large code rewrites
 * **Minor** - New features
 * **Patch** - Bug fixes
 
 # Deploying a release
-**Remember to discuss any new deployments with the appropriate beamline scientist.** The `utility_scripts/deploy/deploy_hyperion.py` script will deploy the latest Hyperion version to a specified beamline. Deployments live in `/dls_sw/ixx/software/bluesky/hyperion_vXXX`. To do a new deployment you should run the deploy script from your Hyperion dev environment with e.g.
+**Remember to discuss any new deployments with the appropriate beamline scientist.** The `utility_scripts/deploy/deploy_hyperion.py` script will deploy the latest Hyperion version to a specified beamline. Deployments live in `/dls_sw/ixx/software/bluesky/hyperion_vXXX`. 
+
+If you have just created a release as above, you may need to run `git fetch --tags` to get the newest release.
+
+To do a new deployment you should run the deploy script from your Hyperion dev environment with e.g.
 ```bash
 python ./utility_scripts/deploy/deploy_hyperion.py i03
 ```
