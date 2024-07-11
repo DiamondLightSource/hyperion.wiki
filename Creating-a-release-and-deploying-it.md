@@ -2,7 +2,7 @@
 Before a release you should run all the system tests on your local machine.
 
 # Creating a release
-1. Make sure dodal has an up-to-date release by following the processes [here](https://github.com/DiamondLightSource/dodal/wiki/Creating-a-Release).
+1. Make sure dodal has an up-to-date release by following the processes [here](https://diamondlightsource.github.io/dodal/main/developer/how-to/make-release.html).
 2. Examine the `setup.cfg` and check whether the versions of `ophyd`, `ophyd-async`, `bluesky` and `blueapi` are pinned to the correct versions, if necessary merge changes to update them.
 3. Run the pre-release workflow [here](https://github.com/DiamondLightSource/hyperion/actions/workflows/pre_release_workflow.yml). Click the "Run workflow" drop-down and enter the release version e.g. `v9.2.0`. The release versions should look like `v{major}.{minor}.{patch}`. See [here](#Deciding-release-numbers) if you're unsure on what the release version should be. Run the workflow.
 4. Go [here](https://github.com/DiamondLightSource/hyperion/releases) and select the newly created draft release. 
